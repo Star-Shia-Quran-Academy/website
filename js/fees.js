@@ -8,90 +8,89 @@ document.addEventListener('DOMContentLoaded', function () {
     // ----- WEEKLY PLANS DATA -----
     // Prices are per month
     // Base: $20 for 1 day/week, +$5 for each additional day
-    const weeklyPlans = [
-        {
-            days: 1,
-            sessionsPerMonth: 4,
-            priceUSD: 20,
-            priceAUD: 20,
-            priceGBP: 13,
-            priceEUR: 15,
-            popular: false
-        },
-        {
-            days: 2,
-            sessionsPerMonth: 8,
-            priceUSD: 25,
-            priceAUD: 25,
-            priceGBP: 16,
-            priceEUR: 18,
-            popular: false
-        },
-        {
-            days: 3,
-            sessionsPerMonth: 12,
-            priceUSD: 30,
-            priceAUD: 30,
-            priceGBP: 20,
-            priceEUR: 20,
-            popular: true
-        },
-        {
-            days: 4,
-            sessionsPerMonth: 16,
-            priceUSD: 35,
-            priceAUD: 35,
-            priceGBP: 22,
-            priceEUR: 22,
-            popular: false
-        },
-        {
-            days: 5,
-            sessionsPerMonth: 20,
-            priceUSD: 40,
-            priceAUD: 40,
-            priceGBP: 25,
-            priceEUR: 25,
-            popular: false
-        }
-    ];
+   const weeklyPlans = [
+    {
+        days: 1,
+        sessionsPerMonth: 4,
+        priceUSD: 20,
+        priceAUD: 30,
+        priceGBP: 16,
+        priceEUR: 18,
+        popular: false
+    },
+    {
+        days: 2,
+        sessionsPerMonth: 8,
+        priceUSD: 25,
+        priceAUD: 38,
+        priceGBP: 20,
+        priceEUR: 23,
+        popular: false
+    },
+    {
+        days: 3,
+        sessionsPerMonth: 12,
+        priceUSD: 30,
+        priceAUD: 45,
+        priceGBP: 24,
+        priceEUR: 28,
+        popular: true
+    },
+    {
+        days: 4,
+        sessionsPerMonth: 16,
+        priceUSD: 35,
+        priceAUD: 53,
+        priceGBP: 28,
+        priceEUR: 32,
+        popular: false
+    },
+    {
+        days: 5,
+        sessionsPerMonth: 20,
+        priceUSD: 40,
+        priceAUD: 60,
+        priceGBP: 32,
+        priceEUR: 37,
+        popular: false
+    }
+];
 
-    // ----- WEEKEND PLANS DATA -----
-    // Saturday: $30/month, Sunday: $30/month, Both: $50/month
-    const weekendPlans = [
-        {
-            name: 'Saturday Only',
-            days: 'Saturday',
-            sessionsPerMonth: 4,
-            priceUSD: 30,
-            priceAUD: 30,
-            priceGBP: 20,
-            priceEUR: 20,
-            icon: 'fa-calendar-day'
-        },
-        {
-            name: 'Sunday Only',
-            days: 'Sunday',
-            sessionsPerMonth: 4,
-            priceUSD: 30,
-            priceAUD: 30,
-            priceGBP: 20,
-            priceEUR: 20,
-            icon: 'fa-calendar-day'
-        },
-        {
-            name: 'Saturday & Sunday',
-            days: 'Both Days',
-            sessionsPerMonth: 8,
-            priceUSD: 50,
-            priceAUD: 50,
-            priceGBP: 33,
-            priceEUR: 33,
-            icon: 'fa-calendar-weekend',
-            popular: true
-        }
-    ];
-
+// ----- WEEKEND PLANS DATA -----
+// Saturday: $30/month, Sunday: $30/month, Both: $50/month
+const weekendPlans = [
+    {
+        name: 'Saturday Only',
+        days: 'Saturday',
+        sessionsPerMonth: 4,
+        priceUSD: 30,
+        priceAUD: 45,
+        priceGBP: 24,
+        priceEUR: 28,
+        icon: 'fa-calendar-day'
+    },
+    {
+        name: 'Sunday Only',
+        days: 'Sunday',
+        sessionsPerMonth: 4,
+        priceUSD: 30,
+        priceAUD: 45,
+        priceGBP: 24,
+        priceEUR: 28,
+        icon: 'fa-calendar-day'
+    },
+    {
+        name: 'Saturday & Sunday',
+        days: 'Both Days',
+        sessionsPerMonth: 8,
+        priceUSD: 50,
+        priceAUD: 75,
+        priceGBP: 40,
+        priceEUR: 47,
+        icon: 'fa-calendar-weekend',
+        popular: true
+    }
+];
         // ----- Render Weekly Plans -----
     function renderWeeklyPlans() {
         const row1Container = document.getElementById('weeklyRow1');
