@@ -7,6 +7,40 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ----- Blog Data (6 rich articles) -----
     const blogPosts = [
+
+                {
+            id: 'female-teacher-guide',
+            title: 'How to Find a Female Shia Quran Teacher for Your Daughter (Online)',
+            category: 'online-learning', // You can also add a new category in your HTML if you prefer
+            date: 'May 30, 2026',
+            author: 'Ustadha Zahra Naqvi',
+            image: 'hadith.webp', // Make sure to upload an image with this name to your images/blog/ folder!
+            excerpt: 'Looking for a safe, qualified female Shia Quran teacher for your daughter? Learn what to look for in an online academy and how to start a free trial.',
+            content: `` // We don't need the full content here for the blog list page
+        },
+
+                {
+            id: 'quran-learning-for-reverts',
+            title: 'Learning the Quran as an Adult Revert to Shia Islam: A Step-by-Step Guide',
+            category: 'online-learning', 
+            date: 'June 10, 2026',
+            author: 'Dr. Syed Abbas',
+            image: 'fiqh.webp', // Upload an image with this name to images/blog/
+            excerpt: 'Feeling overwhelmed after converting to Shia Islam? Learn how to start reading the Quran as an adult beginner with patience and the right teacher.',
+            content: `` 
+        },
+
+                {
+            id: 'online-quran-classes-usa-kids',
+            title: 'Online Quran Classes for Shia Kids in the USA: What Parents Need to Know',
+            category: 'online-learning', 
+            date: 'June 18, 2026',
+            author: 'Ustadha Zahra Naqvi',
+            image: 'usa-kids-blog.webp', // Upload an image with this name to images/blog/
+            excerpt: 'Raising Shia children in America comes with unique challenges. Learn how to choose the best online Quran classes for kids in the USA, from time zones to safety.',
+            content: `` 
+        },
+
         {
             id: 'tajweed-importance',
             title: 'The Importance of Tajweed in Shia Tradition',

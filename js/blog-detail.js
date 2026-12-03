@@ -7,6 +7,165 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ----- Blog Data with authorImage added -----
     const blogPosts = [
+
+                {
+            id: 'female-teacher-guide',
+            title: 'How to Find a Female Shia Quran Teacher for Your Daughter (Online)',
+            category: 'online-learning',
+            date: 'May 30, 2026',
+            author: 'Ustadha Zahra Naqvi',
+            authorImage: 'head-teacher.webp', // Make sure this matches Ustadha Zahra's image in your images/teachers/ folder
+            image: 'hadith.webp', // Make sure to upload an image with this name to your images/blog/ folder!
+            excerpt: 'Looking for a safe, qualified female Shia Quran teacher for your daughter? Learn what to look for in an online academy and how to start a free trial.',
+            content: `
+                <p>For parents raising children in the West, finding the right Islamic education is a top priority. But when it comes to finding an <strong>online Shia Quran teacher for your daughter</strong>, the search can feel overwhelming. You want a teacher who is knowledgeable, patient, and—most importantly—shares your values and understands the importance of a safe learning environment.</p>
+                
+                <p>Whether you live in the USA, UK, Canada, or Europe, online learning has made it easier than ever to access qualified scholars. However, not all online academies are created equal.</p>
+                
+                <p>Here is a step-by-step guide on what to look for when choosing an online female Shia Quran teacher, and how to ensure your daughter’s learning journey is both spiritually enriching and completely safe.</p>
+                
+                <h2>1. Ensure the Teacher is a Qualified Shia Scholar</h2>
+                <p>It is not enough for a teacher to simply know how to read Arabic. When looking for a Shia Quran teacher, you must ensure they have formal training in:</p>
+                <ul>
+                    <li><strong>Tajweed:</strong> The rules of proper Quranic recitation.</li>
+                    <li><strong>Tafseer:</strong> Understanding the context and meaning of the verses.</li>
+                    <li><strong>Shia Fiqh & Aqeedah:</strong> Teachings rooted firmly in the school of Ahlul Bayt (AS).</li>
+                </ul>
+                <p>Always ask for the teacher's credentials. Do they hold an Ijazah? Have they studied in traditional seminaries (Hawza)? At <strong>Star Shia Quran Academy</strong>, all our female instructors, like Ustadha Zahra Naqvi and Ustadha Fatima Zaidi, are highly qualified and deeply rooted in Shia tradition.</p>
+                
+                <h2>2. Prioritize a Safe and Comfortable Environment</h2>
+                <p>For many young girls, learning the Quran is deeply personal. Having a female teacher allows them to ask questions freely, without feeling shy or uncomfortable.</p>
+                <ul>
+                    <li>Look for academies that offer <strong>one-on-one sessions</strong>. This ensures the teacher can focus entirely on your daughter’s specific pace and pronunciation.</li>
+                    <li>Ensure classes are conducted via secure, well-known platforms like Zoom or Google Meet.</li>
+                </ul>
+                
+                <h2>3. Look for Specialized Courses for Kids</h2>
+                <p>Adult Quran classes often move quickly. Children need a different approach. A good female Quran teacher will know how to keep a child engaged using age-appropriate methods.</p>
+                <ul>
+                    <li>Ask if the academy offers a dedicated <strong>"Quran for Kids"</strong> program.</li>
+                    <li>Does the teacher use interactive tools? At our academy, we use screen sharing and digital whiteboards to make sure the student is actively participating, not just listening.</li>
+                </ul>
+                
+                <h2>4. Flexible Scheduling for Western Time Zones</h2>
+                <p>One of the biggest challenges for Shia families in the US, UK, and Australia is finding a teacher who is available after school or on weekends.</p>
+                <ul>
+                    <li>Make sure the academy offers flexible scheduling.</li>
+                    <li><strong>Star Shia Quran Academy</strong> specifically structures its timings to accommodate students in North America and Europe, ensuring your daughter doesn’t have to miss school or sleep to attend her Quran class.</li>
+                </ul>
+                
+                <h2>5. Start with a Free Trial</h2>
+                <p>Never commit to a long-term plan without testing the waters first. A good academy will offer a free trial class. This gives your daughter a chance to meet the teacher and see if they connect, and it gives you a chance to observe the teaching style.</p>
+                
+                <h3>Ready to Start Your Daughter's Journey?</h3>
+                <p>Finding a female Shia Quran teacher doesn’t have to be stressful. You want an academy that treats your daughter with patience, respects her boundaries, and teaches her the Quran with the love of the Ahlul Bayt (AS).</p>
+                <p>At <strong>Star Shia Quran Academy</strong>, our Women’s Division is led by experienced, certified Shia female scholars. We offer 1-on-1 online Quran classes for girls and women worldwide.</p>
+                <p><a href="contact.html" class="btn btn-primary" style="margin-top: 10px; margin-bottom: 10px;">Book a Free Trial Class Today</a></p>
+            `
+        },
+
+                {
+            id: 'quran-learning-for-reverts',
+            title: 'Learning the Quran as an Adult Revert to Shia Islam: A Step-by-Step Guide',
+            category: 'online-learning',
+            date: 'June 10, 2026',
+            author: 'Dr. Syed Abbas',
+            authorImage: 'founder.webp', // Make sure this matches Dr. Syed Abbas's image
+            image: 'fiqh.webp', // Upload an image with this name to images/blog/
+            excerpt: 'Feeling overwhelmed after converting to Shia Islam? Learn how to start reading the Quran as an adult beginner with patience and the right teacher.',
+            content: `
+                <p>Taking the step to embrace Shia Islam is one of the most beautiful and courageous decisions a person can make. However, it can also feel incredibly overwhelming—especially when it comes to reading the Quran in a language you don't yet understand. </p>
+                
+                <p>Many adult reverts feel pressure to learn everything overnight. But learning the Quran is a journey, not a race. The Prophet (PBUH) said, <em>"The best of you are those who learn the Quran and teach it."</em> As a beginner, your sincere intention is the most important step.</p>
+                
+                <p>Here is a practical, step-by-step guide for adult reverts looking to build a relationship with the Quran and the teachings of the Ahlul Bayt (AS) through online learning.</p>
+
+                <h2>Step 1: Start with the Basics (Don't Rush Tajweed)</h2>
+                <p>You cannot run before you can walk. Before diving into complex rules of Tajweed (proper pronunciation), you need to learn the Arabic alphabet and how to read the letters. </p>
+                <p>Do not feel ashamed if you are starting from scratch. Look for an academy that offers a <strong>Quran for Beginners (Nazra)</strong> course specifically designed for adults. A good teacher will be patient, celebrating your small victories rather than overwhelming you with rules.</p>
+
+                <h2>Step 2: Find a Patient Teacher</h2>
+                <p>Learning to read as an adult is very different from learning as a child. You might feel embarrassed about making mistakes, or your tongue may struggle with the Arabic letters (Makharij). </p>
+                <p>You need a teacher who specializes in adult education. You want someone who understands the unique struggles of reverts. When looking for an online academy, ask if they offer <strong>one-on-one classes</strong>. A private setting ensures you can make mistakes confidently without feeling shy in front of a group.</p>
+
+                <h2>Step 3: Understand What You Are Reading (Tafseer)</h2>
+                <p>Reciting the Quran is beautiful, but understanding it is what truly transforms the heart. As a revert, you likely have a deep curiosity about what the Quran is actually telling you.</p>
+                <p>You don't need to learn Arabic fluently right away to understand the Quran. Start by reading English translations and listening to Tafseer (exegesis) lessons. It is crucial to learn Tafseer from the perspective of the <strong>Ahlul Bayt (AS)</strong> to truly understand the Shia worldview.</p>
+
+                <h2>Step 4: Learn the Practical Quran (Duas and Daily Life)</h2>
+                <p>The Quran is a guidebook for your daily life. Along with reading the text, start by learning the short Surahs you need for your daily prayers (Salah), and learn the meaning of important Duas (like Dua Kumayl or Dua Tawassul). </p>
+                <p>This practical approach helps you connect your Quranic learning directly to your daily spiritual practices.</p>
+
+                <h2>Step 5: Join a Supportive Community</h2>
+                <p>It is easy to feel isolated as a new Shia revert, especially if you live in an area without a large Muslim community. Learning online connects you with teachers and classmates who share your values and understand your journey.</p>
+                
+                <h3>You Are Not Alone</h3>
+                <p>At <strong>Star Shia Quran Academy</strong>, we have years of experience guiding adult reverts and beginners. We know that your journey is unique, and we are here to support you with patience, compassion, and authentic knowledge rooted in the teachings of the Ahlul Bayt (AS).</p>
+                <p>You don't need to know how to read a single letter to start. Your journey begins with a single step.</p>
+
+                <p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 10px; margin-bottom: 10px;">Book a Free 1-on-1 Trial Class</a>
+                    <a href="courses.html" class="btn btn-outline btn-sm" style="margin-left: 10px;">View Our Beginner Courses</a>
+                </p>
+            `
+        },
+
+                {
+            id: 'online-quran-classes-usa-kids',
+            title: 'Online Quran Classes for Shia Kids in the USA: What Parents Need to Know',
+            category: 'online-learning',
+            date: 'June 18, 2026',
+            author: 'Ustadha Zahra Naqvi',
+            authorImage: 'head-teacher.webp', 
+            image: 'usa-kids-blog.webp', // Upload an image with this name to images/blog/
+            excerpt: 'Raising Shia children in America comes with unique challenges. Learn how to choose the best online Quran classes for kids in the USA, from time zones to safety.',
+            content: `
+                <p>Raising children in the West is a beautiful blessing, but it also comes with unique challenges—especially when it comes to Islamic education. Between public school, extracurricular activities, and the busy American lifestyle, finding time to teach your children the Quran can feel impossible. </p>
+                
+                <p>Furthermore, finding a local, qualified Shia Quran teacher who understands the needs of children can be very difficult depending on which state you live in. This is why thousands of Shia parents in the USA are turning to online Quran classes.</p>
+                
+                <p>If you are a parent in the United States looking for an online academy for your child, here are the most important things you need to know before you enroll them.</p>
+
+                <h2>1. Time Zones Don't Have to Be a Barrier</h2>
+                <p>One of the biggest concerns parents have is scheduling. If you live in California (PST) or New York (EST), you might worry that a teacher in Pakistan or the UK won't have slots that fit your child's schedule.</p>
+                <p>A reputable online academy will specifically hire teachers and structure their schedules to accommodate North American time zones. Whether your child is available right after school at 4 PM EST, or on Sunday mornings, look for an academy that guarantees a <strong>flexible schedule</strong>. At Star Shia Quran Academy, we ensure our teachers are available during USA daytime and evening hours.</p>
+
+                <h2>2. Ensuring a Safe and Comfortable Environment</h2>
+                <p>Safety is the number one priority for American parents. When looking for an online academy:</p>
+                <ul>
+                    <li>Ensure classes are conducted via secure platforms like Zoom or Google Meet.</li>
+                    <li>Ask if the academy offers <strong>Female teachers for girls</strong>. Many young girls feel much more comfortable learning Tajweed with a female Ustadha.</li>
+                    <li>Look for <strong>One-on-One classes</strong>. Private sessions allow the teacher to focus entirely on your child's progress and keep them engaged, rather than getting lost in a group class.</li>
+                </ul>
+
+                <h2>3. The Curriculum Must Be Shia-Specific</h2>
+                <p>You don't just want your child to read Arabic; you want them to grow up loving the Ahlul Bayt (AS). Generic Quran apps often teach Tafseer or Islamic history from a different perspective. </p>
+                <p>Ensure the academy’s curriculum is rooted in Shia tradition. Your child should be learning Duas, the history of Karbala, and the lives of the 14 Masoomeen (AS) alongside their Quranic studies.</p>
+
+                <h2>4. Keeping Kids Engaged</h2>
+                <p>American kids are used to interactive screens and fast-paced learning. A good online Quran teacher will know how to keep a child's attention. Ask the academy if their teachers use:
+                </p>
+                <ul>
+                    <li>Screen sharing and digital whiteboards.</li>
+                    <li>Fun digital rewards or points for good recitation.</li>
+                    <li>Interactive games for learning the Arabic letters (for younger children).</li>
+                </ul>
+
+                <h2>5. Start with a Free Trial Class</h2>
+                <p>Every child learns differently. Some need a gentle, slow approach, while others need a firm, encouraging push. Before you commit to a monthly plan, always ask for a <strong>Free Trial</strong>. This allows your child to meet the teacher and ensures it is a good fit before you pay.</p>
+
+                <h3>Connecting Your Child to Their Faith</h3>
+                <p>Living in the USA means your child is surrounded by a culture that doesn't always reflect Islamic values. Providing them with a dedicated, kind, and qualified Shia Quran teacher is one of the best gifts you can give them. It grounds them in their identity and connects them to the Ahlul Bayt (AS).</p>
+
+                <p>At <strong>Star Shia Quran Academy</strong>, we specialize in teaching Shia children across the USA and Canada. Our certified teachers are experts at making online learning fun, safe, and deeply spiritual.</p>
+
+                <p>
+                    <a href="contact.html" class="btn btn-primary" style="margin-top: 10px; margin-bottom: 10px;">Claim Your Child's Free Trial Class</a>
+                    <a href="courses.html" class="btn btn-outline btn-sm" style="margin-left: 10px;">View Our Kids Courses</a>
+                </p>
+            `
+        },
+
         {
             id: 'tajweed-importance',
             title: 'The Importance of Tajweed in Shia Tradition',
