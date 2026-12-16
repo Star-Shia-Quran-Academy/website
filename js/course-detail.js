@@ -96,6 +96,17 @@ document.addEventListener('DOMContentLoaded', function () {
         <li><strong>Flexible learning</strong> with one-on-one and group options</li>
         <li><strong>Comprehensive materials</strong> including notes and resources</li>
     </ul>
+
+        <h3>Sample Lesson: Surah Al-Fatiha (Simple English)</h3>
+    <p>Watch a short explanation of Surah Al-Fatiha in simple English to see how our Tafseer classes are taught.</p>
+    <div class="video-frame" style="max-width: 800px; margin: 2rem auto;">
+        <a href="https://www.youtube.com/watch?v=dM54b1sjHdU" target="_blank" rel="noopener"
+           style="display: block; position: relative; background: url('https://img.youtube.com/vi/dM54b1sjHdU/maxresdefault.jpg') center/cover no-repeat; aspect-ratio: 16/9; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.1);">
+            <span style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 80px; background: rgba(42, 107, 59, 0.9); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                <i class="fas fa-play" style="color: white; font-size: 2rem; margin-left: 5px;"></i>
+            </span>
+        </a>
+    </div>
     
     <h3>Who Is This Course For?</h3>
     <p>
