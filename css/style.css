@@ -1477,3 +1477,68 @@ h3 {
         display: none;
     }
 }
+
+/* ============================== */
+/* WELCOME VIDEO                  */
+/* ============================== */
+.welcome-video {
+    padding: 4rem 0;
+    background: #fff;
+}
+
+.welcome-video .video-frame {
+    max-width: 800px;
+    margin: 2rem auto 0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.welcome-video .video-frame a {
+    display: block;
+    position: relative;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    aspect-ratio: 16 / 9;
+}
+
+.welcome-video .play-btn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    background: rgba(42, 107, 59, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.welcome-video .video-frame a:hover .play-btn {
+    transform: translate(-50%, -50%) scale(1.08);
+    background: rgba(42, 107, 59, 1);
+}
+
+.welcome-video .play-btn i {
+    color: #fff;
+    font-size: 2rem;
+    margin-left: 5px;
+}
+
+/* Mobile tweak */
+@media (max-width: 600px) {
+    .welcome-video {
+        padding: 2.5rem 0;
+    }
+    .welcome-video .play-btn {
+        width: 60px;
+        height: 60px;
+    }
+    .welcome-video .play-btn i {
+        font-size: 1.5rem;
+    }
+}
