@@ -1542,3 +1542,42 @@ h3 {
         font-size: 1.5rem;
     }
 }
+/* ============================== */
+/* SEO INTRO CONTENT BLOCK        */
+/* ============================== */
+.seo-intro {
+    padding: 60px 0;
+    background-color: #f9fafb;
+}
+
+.seo-intro .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.seo-intro p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #374151;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.seo-intro strong {
+    color: #111827;
+    font-weight: 600;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .seo-intro {
+        padding: 40px 0;
+    }
+
+    .seo-intro p {
+        font-size: 1rem;
+        line-height: 1.7;
+        text-align: left;
+    }
+}
