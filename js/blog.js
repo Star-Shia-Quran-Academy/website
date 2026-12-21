@@ -9,6 +9,17 @@ document.addEventListener('DOMContentLoaded', function () {
     const blogPosts = [
 
                 {
+            id: 'best-shia-quran-academy-2026',
+            title: 'Best Shia Quran Academy: How to Choose the Right One in 2026',
+            category: 'online-learning',
+            date: 'December 21, 2026',
+            author: 'Dr. Syed Abbas',
+            image: 'best-shia-quran-academy-2026.webp', // Upload this image to images/blog/
+            excerpt: 'Looking for the best Shia Quran Academy? Learn how to choose the right online Shia Quran academy in 2026 — teachers, Tajweed, fees, and more.',
+            content: `` // Full content lives in blog-detail.js
+        },
+
+                {
             id: 'female-teacher-guide',
             title: 'How to Find a Female Shia Quran Teacher for Your Daughter (Online)',
             category: 'online-learning', // You can also add a new category in your HTML if you prefer

@@ -9,6 +9,55 @@ document.addEventListener('DOMContentLoaded', function () {
     const blogPosts = [
 
                 {
+            id: 'best-shia-quran-academy-2026',
+            title: 'Best Shia Quran Academy: How to Choose the Right One in 2026',
+            category: 'online-learning',
+            date: 'December 21, 2026',
+            author: 'Dr. Syed Abbas',
+            authorImage: 'founder.webp', // matches your founder image in images/teachers/
+            image: 'best-shia-quran-academy-2026.webp',
+            excerpt: 'Looking for the best Shia Quran Academy? Learn how to choose the right online Shia Quran academy in 2026 — teachers, Tajweed, fees, and more.',
+            content: `
+                <p>Choosing the <strong>best Shia Quran Academy</strong> is one of the most important decisions for any Shia Muslim family who wants authentic Quranic education for their children or themselves. With dozens of <strong>online Shia Quran academies</strong> available today, it can be difficult to know which one is genuinely qualified, trustworthy, and right for your needs.</p>
+
+                <h2>Why Choosing the Right Shia Quran Academy Matters</h2>
+                <p>The Quran is the foundation of Islamic life, and learning it correctly — with proper Tajweed, authentic Tafseer, and teachings rooted in the Ahlul Bayt (AS) — requires qualified teachers. A poor choice can lead to incorrect recitation, confusion about Islamic principles, or wasted time and money.</p>
+                <p>A reputable <strong>Shia Quran Academy</strong> will offer structured courses, certified Shia scholars, flexible scheduling, and a supportive learning environment.</p>
+
+                <h2>7 Key Factors to Look For in an Online Shia Quran Academy</h2>
+
+                <h3>1. Certified Shia Teachers</h3>
+                <p>The most important factor is the qualification of the teachers. Look for an academy whose instructors hold Ijazah, have formal Islamic education, and specialize in teaching the Quran according to Shia tradition.</p>
+
+                <h3>2. Authentic Shia Curriculum</h3>
+                <p>The academy should teach Tajweed, Tafseer, Arabic, Fiqh, and Aqeedah from the perspective of the Ahlul Bayt (AS). Avoid academies that do not clearly identify their scholarly tradition.</p>
+
+                <h3>3. One-on-One and Group Classes</h3>
+                <p>The best <strong>online Shia Quran academy</strong> offers both one-on-one sessions (for personalized attention) and small group classes (for affordable learning and peer interaction).</p>
+
+                <h3>4. Flexible Scheduling</h3>
+                <p>Since students live across different time zones, a good academy should offer flexible class timings — including evenings and weekends.</p>
+
+                <h3>5. Transparent Fees</h3>
+                <p>Avoid academies with hidden charges. Look for clear pricing, free trial classes, and the option to pay monthly or per lesson.</p>
+
+                <h3>6. Progress Tracking</h3>
+                <p>A quality academy provides regular assessments, progress reports, and personalized learning plans for each student.</p>
+
+                <h3>7. Student Testimonials and Reviews</h3>
+                <p>Check reviews, testimonials, and social media presence. Real feedback from other families is one of the best indicators of quality.</p>
+
+                <h2>Why Star Shia Quran Academy Is a Trusted Choice</h2>
+                <p>At <strong>Star Shia Quran Academy</strong>, we combine authentic Shia scholarship with modern online teaching tools. Our certified Shia teachers offer one-on-one and group classes in Tajweed, Tafseer, Arabic, and Islamic studies — for children, adults, and reverts.</p>
+                <p>We offer flexible scheduling, transparent fees, and a free trial class so you can experience our teaching before committing.</p>
+
+                <h2>Start Your Quranic Journey Today</h2>
+                <p>Choosing the <strong>best Shia Quran Academy</strong> doesn't have to be overwhelming. Focus on teacher qualifications, authentic curriculum, flexibility, and transparent pricing — and you'll find the right fit.</p>
+                <p>Ready to begin? <a href="contact.html" class="btn btn-primary" style="margin-top: 10px; margin-bottom: 10px;">Book a Free Trial Class</a></p>
+            `
+        },
+
+                {
             id: 'female-teacher-guide',
             title: 'How to Find a Female Shia Quran Teacher for Your Daughter (Online)',
             category: 'online-learning',
