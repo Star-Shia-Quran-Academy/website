@@ -439,3 +439,80 @@
         font-size: 1rem;
     }
 }
+
+/* ---------- FEATURED STATIC POST ---------- */
+.featured-static-post {
+    position: relative;
+    background: linear-gradient(135deg, #ffffff 0%, #f8faf6 100%);
+    border: 1px solid #e6efe6;
+    border-left: 5px solid #2a6b3b;
+    border-radius: 16px;
+    padding: 1.5rem 1.8rem;
+    margin-bottom: 2.5rem;
+    box-shadow: 0 6px 24px rgba(42, 107, 59, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.featured-static-post:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 36px rgba(42, 107, 59, 0.12);
+    border-left-color: #b8860b;
+}
+
+.featured-badge {
+    display: inline-block;
+    background: #2a6b3b;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 0.25rem 0.9rem;
+    border-radius: 30px;
+    margin-bottom: 0.6rem;
+}
+
+.featured-static-post h3 {
+    font-size: 1.35rem;
+    margin: 0 0 0.4rem;
+    line-height: 1.4;
+}
+
+.featured-static-post h3 a {
+    color: #1e1e2a;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.featured-static-post h3 a i {
+    font-size: 0.9rem;
+    margin-left: 6px;
+    color: #2a6b3b;
+    transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.featured-static-post:hover h3 a {
+    color: #2a6b3b;
+}
+
+.featured-static-post:hover h3 a i {
+    transform: translateX(4px);
+    color: #b8860b;
+}
+
+.featured-static-post p {
+    margin: 0;
+    color: #4e4e62;
+    font-size: 0.98rem;
+    line-height: 1.6;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .featured-static-post {
+        padding: 1.2rem 1.2rem;
+    }
+    .featured-static-post h3 {
+        font-size: 1.15rem;
+    }
+}
